@@ -1,18 +1,10 @@
 {
     "name": "motor",
-    "version": "0.0.1",
-    "description": "This is dc motor, stepper motor, steering gear library.",
+    "version": "0.1.0",
+    "description": "Slow Decay DC motor control with batched PCA9685 writes and communication fault latch",
     "license": "GNU",
-    "dependencies": {
-        "core": "*"
-    },
-    "files": [
-        "README.md",
-        "main.ts",
-        "_locales/zh/motor-strings.json"
-    ],
-    "testFiles": [
-        "test.ts"
-    ],
+    "dependencies": { "core": "*" },
+    "files": ["README.md", "main.ts", "_locales/zh/motor-strings.json"],
+    "testFiles": ["test.ts"],
     "public": false
 }
